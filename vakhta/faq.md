@@ -14,7 +14,7 @@ No. Voice chat goes live between the players in your game and that's it. Nothing
 
 ## Do you collect any data?
 
-Nothing about you. No analytics, no tracking, no ads, no accounts, and we don't have servers. The one thing we do look at is worldwide run totals: how many crews make it to each day, what kills them and which characters they play, added up by Steam across everyone, so we can tune the difficulty. They carry no names or IDs. If you'd rather your games weren't counted, switch off Settings > Voice > Share run totals. The [privacy policy](privacy-policy.md) has the details.
+Nothing about you. No analytics, no tracking, no ads, no accounts, and we don't have servers. The one thing we do look at is worldwide run totals: how many crews make it to each day, what kills them and how soon, which characters they play and whether people come back for another run, added up by Steam across everyone, so we can tune the difficulty. They carry no names or IDs. If you'd rather your games weren't counted, switch off Settings > Voice > Share run totals. The [privacy policy](privacy-policy.md) has the details.
 
 ## Can I see the run totals?
 
