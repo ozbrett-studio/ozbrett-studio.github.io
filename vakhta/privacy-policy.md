@@ -1,6 +1,6 @@
 # VAKHTA Privacy Policy
 
-Last updated: 3 December 2026
+Last updated: 4 December 2026
 
 VAKHTA is made by ozbrett. If you have any questions about this policy, email us at vakhatdev@gmail.com.
 
@@ -8,7 +8,7 @@ VAKHTA is made by ozbrett. If you have any questions about this policy, email us
 
 We don't collect your data. Not your voice, not your chat, not your hardware, not your location, nothing that says who you are. We don't run servers, analytics, ads or tracking, and we don't sell or share anything, because we don't have anything to sell or share. All we want from you is your time, and for you to have a good time with it.
 
-The one thing the game does add to is a set of worldwide run totals: how many crews reach each day, and what kills them. They're counts, added up by Steam across everyone who plays, and they're there so we can get the difficulty right. More on that below, including how to switch it off.
+The one thing the game does add to is a set of worldwide run totals: how many crews reach each day, what kills them, and which characters they play. They're counts, added up by Steam across everyone who plays, and they're there so we can get the difficulty right. More on that below, including how to switch it off.
 
 The rest of this page explains how the game works without collecting anything, so you can check that for yourself.
 
@@ -22,7 +22,7 @@ A game of VAKHTA is hosted on one of the players' computers. There's no server o
 
 ## Run totals
 
-When you host a game, your game adds to a handful of counters at a few moments in a run: when the crew sets out on a day, when someone in the crew dies, and when the crew wins. What it adds is only this: the day, the difficulty, the size of the crew on day one, the site, and what did the killing (a monster, a trap, a fall and so on). No names, no Steam IDs, no chat, no voice, no times, no places you went.
+When you host a game, your game adds to a handful of counters at a few moments in a run: when the crew sets out on a day, when someone in the crew dies, when the whole crew is wiped out, when the crew finishes the demo, and when the crew wins. What it adds is only this: the day, the difficulty, the size of the crew and which characters (Strelok, Shturmovik and so on) it set out as on day one, the site, the character of whoever died, and what did the killing (a monster, a trap, a pit, a fall, a crewmate's fire and so on). No names, no Steam IDs, no chat, no voice, no times, no places you went.
 
 These counters are kept by Steam as stats on the host's Steam account, the same way achievement progress is, and Steam adds them up across every player. We only ever look at the worldwide totals, and we may publish them, because they say nothing about anyone in particular. Only the host's game counts, so a crew of four is one run, not four.
 
